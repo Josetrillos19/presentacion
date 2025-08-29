@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagrama de Componente - Sistema de Inventarios</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="diagram-viewer-section">
+        <div class="diagram-viewer-content">
+            <!-- Header -->
+            <div class="diagram-header">
+                <button class="back-btn" onclick="goToPage('diagramas.html')">
+                    <span class="btn-icon">←</span>
+                    <span class="btn-text">Volver a Diagramas</span>
+                </button>
+                <h1 class="diagram-title">🧩 Diagrama de Componente</h1>
+            </div>
+
+            <!-- Descripción -->
+            <div class="diagram-description">
+                <h2>Descripción del Diagrama</h2>
+                <p>
+                    Este diagrama ilustra la <span class="highlight-text">arquitectura de componentes</span> 
+                    del sistema, mostrando los módulos principales, sus interfaces y las 
+                    dependencias entre los diferentes componentes del sistema de inventarios.
+                </p>
+            </div>
+
+            <!-- Imagen del diagrama -->
+            <div class="diagram-container">
+                <div class="diagram-image-wrapper">
+                    <img src="img/diagramas/diagrama de componente.png" 
+                         alt="Diagrama de Componente del Sistema" 
+                         class="diagram-image"
+                         onclick="toggleFullscreen(this)">
+                    <div class="zoom-hint">
+                        <span class="zoom-icon">🔍</span>
+                        <span>Haz clic para ampliar</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detalles técnicos -->
+            <div class="diagram-details">
+                <h2>Detalles Técnicos</h2>
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <h4>🎯 Propósito</h4>
+                        <p>Mostrar la organización modular y arquitectura del sistema</p>
+                    </div>
+                    <div class="detail-item">
+                        <h4>📋 Elementos Principales</h4>
+                        <p>Componentes, interfaces, puertos y conectores</p>
+                    </div>
+                    <div class="detail-item">
+                        <h4>🔗 Dependencias</h4>
+                        <p>Relaciones entre módulos y servicios externos</p>
+                    </div>
+                    <div class="detail-item">
+                        <h4>🏗️ Componentes Clave</h4>
+                        <p>Frontend, Backend, Base de Datos, API Gateway</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navegación entre diagramas -->
+            <div class="diagram-navigation">
+                <button class="nav-diagram-btn" onclick="goToPage('diagrama-clase.html')">
+                    <span class="btn-icon">←</span>
+                    <span class="btn-text">Diagrama de Clase</span>
+                </button>
+                <button class="nav-diagram-btn" onclick="goToPage('diagramas.html')">
+                    <span class="btn-icon">📊</span>
+                    <span class="btn-text">Todos los Diagramas</span>
+                </button>
+                <button class="nav-diagram-btn" onclick="goToPage('diagrama-despliegue.html')">
+                    <span class="btn-text">Diagrama de Despliegue</span>
+                    <span class="btn-icon">→</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para vista completa -->
+    <div id="fullscreenModal" class="fullscreen-modal" onclick="closeFullscreen()">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeFullscreen()">&times;</span>
+            <img id="fullscreenImage" src="" alt="Diagrama en pantalla completa">
+        </div>
+    </div>
+
+    <script src="diagramas-script.js"></script>
+</body>
+</html>

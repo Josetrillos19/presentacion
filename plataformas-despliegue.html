@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataformas de Despliegue - Gestión de Inventario Licores</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p>Cargando plataformas de despliegue...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <i class="fas fa-boxes"></i>
+                <span>Gestión de Inventario Licores</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="introduccion.html" class="nav-link"><i class="fas fa-info-circle"></i> Introducción</a>
+                </li>
+                <li><a href="justificacion.html" class="nav-link"><i class="fas fa-balance-scale"></i> Justificación</a>
+                </li>
+                <li><a href="objetivos.html" class="nav-link"><i class="fas fa-bullseye"></i> Objetivos</a></li>
+                <li><a href="problematica.html" class="nav-link"><i class="fas fa-exclamation-triangle"></i>
+                        Problemática</a></li>
+                <li><a href="alcance.html" class="nav-link"><i class="fas fa-expand-arrows-alt"></i> Alcance</a></li>
+                <li><a href="herramientas.html" class="nav-link"><i class="fas fa-tools"></i> Herramientas</a></li>
+                <li><a href="diagramas.html" class="nav-link"><i class="fas fa-project-diagram"></i> Diagramas</a></li>
+                <li><a href="prototipo.html" class="nav-link"><i class="fas fa-cube"></i> Prototipo</a></li>
+                <li><a href="plataformas-despliegue.html" class="nav-link active"><i class="fas fa-cloud"></i>
+                        Plataformas</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="main-content">
+        <br><br>
+
+        <section class="introduccion-section">
+            <div class="introduccion-content">
+                <h1 class="main-title">Plataformas de Despliegue</h1>
+
+                <div class="introduccion-main">
+
+
+
+                    <!-- PythonAnywhere -->
+                    <div class="caracteristicas-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <h4>PythonAnywhere</h4>
+                        </div>
+                        <div class="card-content">
+                            <p>Plataforma en la nube especializada en aplicaciones Python con hosting gratuito y
+                                de pago.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Hosting gratuito con limitaciones</li>
+                                <li><i class="fas fa-check"></i> Soporte nativo para Django/Flask</li>
+                                <li><i class="fas fa-check"></i> Base de datos MySQL incluida</li>
+                                <li><i class="fas fa-check"></i> Terminal web integrado</li>
+                                <li><i class="fas fa-check"></i> Configuración simplificada</li>
+                            </ul>
+                            <div class="card-benefits">
+                                <div class="benefit-item">
+                                    <strong><i class="fas fa-thumbs-up"></i> Ventajas:</strong>
+                                    Fácil configuración para Python, plan gratuito disponible, ideal para
+                                    prototipos
+                                </div>
+                                <div class="benefit-item">
+                                    <strong><i class="fas fa-thumbs-down"></i> Desventajas:</strong>
+                                    Limitaciones en plan gratuito, menos escalabilidad, dependencia de la
+                                    plataforma
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vercel -->
+                    <div class="caracteristicas-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h4>Vercel</h4>
+                        </div>
+                        <div class="card-content">
+                            <p>Plataforma de despliegue optimizada para aplicaciones frontend y funciones
+                                serverless.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Despliegue automático desde Git</li>
+                                <li><i class="fas fa-check"></i> CDN global integrado</li>
+                                <li><i class="fas fa-check"></i> Funciones serverless</li>
+                                <li><i class="fas fa-check"></i> Optimización automática</li>
+                                <li><i class="fas fa-check"></i> Certificados SSL automáticos</li>
+                            </ul>
+                            <div class="card-benefits">
+                                <div class="benefit-item">
+                                    <strong><i class="fas fa-thumbs-up"></i> Ventajas:</strong>
+                                    Excelente rendimiento, integración con Git, escalabilidad automática
+                                </div>
+                                <div class="benefit-item">
+                                    <strong><i class="fas fa-thumbs-down"></i> Desventajas:</strong>
+                                    Limitado para backend complejo, costos en aplicaciones grandes, dependencia
+                                    de servicios externos
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Docker -->
+                    <div class="caracteristicas-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fab fa-docker"></i>
+                            </div>
+                            <h4>Docker</h4>
+                        </div>
+                        <div class="card-content">
+                            <p>Plataforma de contenedorización que permite empaquetar la aplicación con todas
+                                sus dependencias.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Contenedorización completa</li>
+                                <li><i class="fas fa-check"></i> Portabilidad entre entornos</li>
+                                <li><i class="fas fa-check"></i> Aislamiento de dependencias</li>
+                                <li><i class="fas fa-check"></i> Escalabilidad horizontal</li>
+                                <li><i class="fas fa-check"></i> Orquestación con Kubernetes</li>
+                            </ul>
+                            <div class="card-benefits">
+                                <div class="benefit-item">
+                                    <strong><i class="fas fa-thumbs-up"></i> Ventajas:</strong>
+                                    Máxima portabilidad, entornos consistentes, escalabilidad avanzada
+                                </div>
+                                <div class="benefit-item">
+                                    <strong><i class="fas fa-thumbs-down"></i> Desventajas:</strong>
+                                    Curva de aprendizaje, complejidad de configuración, overhead de recursos
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <div class="container">
+                    <div class="footer-content">
+                        <div class="footer-section">
+                            <h3><i class="fas fa-boxes"></i> Gestión de Inventario Licores</h3>
+                            <p>Sistema integral para la administración de inventarios en el sector comercial de
+                                licores.</p>
+                        </div>
+                        <div class="footer-section">
+                            <h3><i class="fas fa-link"></i> Enlaces Rápidos</h3>
+                            <p><a href="introduccion.html">Introducción</a></p>
+                            <p><a href="justificacion.html">Justificación</a></p>
+                            <p><a href="objetivos.html">Objetivos</a></p>
+                            <p><a href="herramientas.html">Herramientas</a></p>
+                        </div>
+                        <div class="footer-section">
+                            <h3><i class="fas fa-envelope"></i> Contacto</h3>
+                            <p>Email: info@gestionlicores.com</p>
+                            <p>Teléfono: +57 (1) 234-5678</p>
+                            <p>Dirección: Bogotá, Colombia</p>
+                        </div>
+                    </div>
+
+                    <div class="footer-bottom">
+                        <p>&copy; 2024 Gestión de Inventario Licores. Todos los derechos reservados.</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+            <script src="script.js"></script>
+            <script src="plataformas-script.js"></script>
+</body>
+
+</html>

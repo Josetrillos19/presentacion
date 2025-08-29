@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prototipo - Sistema de Gestión de Diagramas UML</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p>Cargando prototipo...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <nav class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-project-diagram"></i>
+                <span>Gestión de Inventario Licores</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="introduccion.html" class="nav-link"><i class="fas fa-info-circle"></i> Introducción</a>
+                </li>
+                <li><a href="problematica.html" class="nav-link"><i class="fas fa-exclamation-triangle"></i>
+                        Problemática</a></li>
+                <li><a href="justificacion.html" class="nav-link"><i class="fas fa-balance-scale"></i> Justificación</a>
+                </li>
+                <li><a href="objetivos.html" class="nav-link"><i class="fas fa-bullseye"></i> Objetivos</a></li>
+                <li><a href="alcance.html" class="nav-link"><i class="fas fa-expand-arrows-alt"></i> Alcance</a></li>
+                <li><a href="herramientas.html" class="nav-link"><i class="fas fa-tools"></i> Herramientas</a></li>
+                <li><a href="diagramas.html" class="nav-link"><i class="fas fa-sitemap"></i> Diagramas</a></li>
+                <li><a href="prototipo.html" class="nav-link active"><i class="fas fa-cube"></i> Prototipo</a></li>
+                <li><a href="plataformas-despliegue.html" class="nav-link"><i class="fas fa-cloud"></i> Plataformas</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="page-header">
+            <h1 class="page-title">
+                <i class="fas fa-cube"></i>
+                Prototipo del Sistema
+            </h1>
+            <p class="page-subtitle">Visualización del diseño y funcionalidades del sistema de gestión de diagramas UML
+            </p>
+        </div>
+
+        <section class="prototipo-section">
+
+
+            <div class="prototype-gallery">
+                <div class="gallery-header">
+                    <h3><i class="fas fa-images"></i> Galería de Pantallas</h3>
+                    <p>Navegue por las diferentes pantallas del prototipo haciendo clic en las imágenes para verlas en
+                        detalle.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-image="img/prototipo/1.jpg">
+                        <img src="img/prototipo/1.jpg" alt="Pantalla 1 del prototipo" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Pantalla 1</h4>
+                                <p>Página de bienvenida</p>
+                                <button class="view-btn" onclick="openImageModal('img/prototipo/1.jpg')">
+                                    <i class="fas fa-expand"></i> Ver completa
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="img/prototipo/2.jpg">
+                        <img src="img/prototipo/2.jpg" alt="Pantalla 2 del prototipo" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Pantalla 2</h4>
+                                <p>Inicio de sesión</p>
+                                <button class="view-btn" onclick="openImageModal('img/prototipo/2.jpg')">
+                                    <i class="fas fa-expand"></i> Ver completa
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="img/prototipo/3.jpg">
+                        <img src="img/prototipo/3.jpg" alt="Pantalla 3 del prototipo" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Pantalla 3</h4>
+                                <p>Registro de usuario</p>
+                                <button class="view-btn" onclick="openImageModal('img/prototipo/3.jpg')">
+                                    <i class="fas fa-expand"></i> Ver completa
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="img/prototipo/4.jpg">
+                        <img src="img/prototipo/4.jpg" alt="Pantalla 4 del prototipo" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Pantalla 4</h4>
+                                <p>Dashboard principal</p>
+                                <button class="view-btn" onclick="openImageModal('img/prototipo/4.jpg')">
+                                    <i class="fas fa-expand"></i> Ver completa
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="img/prototipo/5.jpg">
+                        <img src="img/prototipo/5.jpg" alt="Pantalla 5 del prototipo" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Pantalla 5</h4>
+                                <p>Editor de diagramas de clase</p>
+                                <button class="view-btn" onclick="openImageModal('img/prototipo/5.jpg')">
+                                    <i class="fas fa-expand"></i> Ver completa
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="img/prototipo/6.jpg">
+                        <img src="img/prototipo/6.jpg" alt="Pantalla 6 del prototipo" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Pantalla 6</h4>
+                                <p>Vista de proyectos</p>
+                                <button class="view-btn" onclick="openImageModal('img/prototipo/6.jpg')">
+                                    <i class="fas fa-expand"></i> Ver completa
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="img/prototipo/7.jpg">
+                        <img src="img/prototipo/7.jpg" alt="Pantalla 7 del prototipo" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Pantalla 7</h4>
+                                <p>Biblioteca de componentes</p>
+                                <button class="view-btn" onclick="openImageModal('img/prototipo/7.jpg')">
+                                    <i class="fas fa-expand"></i> Ver completa
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="img/prototipo/8.jpg">
+                        <img src="img/prototipo/8.jpg" alt="Pantalla 8 del prototipo" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Pantalla 8</h4>
+                                <p>Editor de diagramas avanzado</p>
+                                <button class="view-btn" onclick="openImageModal('img/prototipo/8.jpg')">
+                                    <i class="fas fa-expand"></i> Ver completa
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="img/prototipo/9.jpg">
+                        <img src="img/prototipo/9.jpg" alt="Pantalla 9 del prototipo" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Pantalla 9</h4>
+                                <p>Gestión de usuarios</p>
+                                <button class="view-btn" onclick="openImageModal('img/prototipo/9.jpg')">
+                                    <i class="fas fa-expand"></i> Ver completa
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="img/prototipo/10.jpg">
+                        <img src="img/prototipo/10.jpg" alt="Pantalla 10 del prototipo" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Pantalla 10</h4>
+                                <p>Panel de administración</p>
+                                <button class="view-btn" onclick="openImageModal('img/prototipo/10.jpg')">
+                                    <i class="fas fa-expand"></i> Ver completa
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="img/prototipo/11.jpg">
+                        <img src="img/prototipo/11.jpg" alt="Pantalla 11 del prototipo" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h4>Pantalla 11</h4>
+                                <p>Vista de configuración avanzada</p>
+                                <button class="view-btn" onclick="openImageModal('img/prototipo/11.jpg')">
+                                    <i class="fas fa-expand"></i> Ver completa
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Navigation Buttons -->
+        <div class="navigation-buttons">
+            <a href="diagramas.html" class="nav-btn prev-btn">
+                <i class="fas fa-arrow-left"></i>
+                Diagramas
+            </a>
+            <a href="index.html" class="nav-btn home-btn">
+                <i class="fas fa-home"></i>
+                Inicio
+            </a>
+            <a href="plataformas-despliegue.html" class="nav-btn next-btn">
+                Plataformas
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sistema UML</h3>
+                <p>Plataforma integral para la gestión y creación de diagramas UML</p>
+            </div>
+            <div class="footer-section">
+                <h3>Navegación</h3>
+                <p>Explore todas las secciones del proyecto</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Sistema de Gestión UML. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal para imágenes -->
+    <div class="image-modal" id="imageModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeImageModal()">&times;</button>
+            <img class="modal-image" id="modalImage" src="" alt="">
+        </div>
+    </div>
+
+    <script src="prototipo-script.js"></script>
+</body>
+
+</html>

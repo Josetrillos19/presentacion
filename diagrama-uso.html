@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagrama de Casos de Uso - Sistema de Inventarios</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="diagram-viewer-section">
+        <div class="diagram-viewer-content">
+            <!-- Header -->
+            <div class="diagram-header">
+                <button class="back-btn" onclick="goToPage('diagramas.html')">
+                    <span class="btn-icon">←</span>
+                    <span class="btn-text">Volver a Diagramas</span>
+                </button>
+                <h1 class="diagram-title">👥 Diagrama de Casos de Uso</h1>
+            </div>
+
+            <!-- Descripción -->
+            <div class="diagram-description">
+                <h2>Descripción del Diagrama</h2>
+                <p>
+                    Este diagrama presenta los <span class="highlight-text">casos de uso principales</span> 
+                    del sistema, mostrando las funcionalidades disponibles para cada tipo de usuario 
+                    y las interacciones entre actores y el sistema de gestión de inventarios.
+                </p>
+            </div>
+
+            <!-- Imagen del diagrama -->
+            <div class="diagram-container">
+                <div class="diagram-image-wrapper">
+                    <img src="img/diagramas/diagrama de uso.png" 
+                         alt="Diagrama de Casos de Uso del Sistema" 
+                         class="diagram-image"
+                         onclick="toggleFullscreen(this)">
+                    <div class="zoom-hint">
+                        <span class="zoom-icon">🔍</span>
+                        <span>Haz clic para ampliar</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detalles técnicos -->
+            <div class="diagram-details">
+                <h2>Detalles Técnicos</h2>
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <h4>🎯 Propósito</h4>
+                        <p>Definir las funcionalidades del sistema desde la perspectiva del usuario</p>
+                    </div>
+                    <div class="detail-item">
+                        <h4>📋 Elementos Principales</h4>
+                        <p>Actores, casos de uso, relaciones y límites del sistema</p>
+                    </div>
+                    <div class="detail-item">
+                        <h4>👤 Actores</h4>
+                        <p>Administrador, Empleado, Cliente, Sistema de Pagos</p>
+                    </div>
+                    <div class="detail-item">
+                        <h4>⚙️ Funcionalidades</h4>
+                        <p>Gestión de productos, pedidos, inventario y reportes</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navegación entre diagramas -->
+            <div class="diagram-navigation">
+                <button class="nav-diagram-btn" onclick="goToPage('diagrama-secuencia.html')">
+                    <span class="btn-icon">←</span>
+                    <span class="btn-text">Diagrama de Secuencia</span>
+                </button>
+                <button class="nav-diagram-btn" onclick="goToPage('diagramas.html')">
+                    <span class="btn-icon">📊</span>
+                    <span class="btn-text">Todos los Diagramas</span>
+                </button>
+                <button class="nav-diagram-btn" onclick="goToPage('modelo-entidad-relacion.html')">
+                    <span class="btn-text">Modelo E-R</span>
+                    <span class="btn-icon">→</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para vista completa -->
+    <div id="fullscreenModal" class="fullscreen-modal" onclick="closeFullscreen()">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeFullscreen()">&times;</span>
+            <img id="fullscreenImage" src="" alt="Diagrama en pantalla completa">
+        </div>
+    </div>
+
+    <script src="diagramas-script.js"></script>
+</body>
+</html>

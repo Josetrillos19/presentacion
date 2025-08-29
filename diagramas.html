@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagramas del Sistema - Presentación</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header Principal -->
+    <header class="main-header">
+        <nav class="main-nav">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <i class="fas fa-boxes"></i>
+                    <span>Gestión de Inventario Licores</span>
+                </div>
+
+                <button class="nav-toggle" aria-label="Abrir menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="introduccion.html" class="nav-link"><i class="fas fa-info-circle"></i> Introducción</a>
+                    </li>
+                    <li><a href="alcance.html" class="nav-link"><i class="fas fa-target"></i> Alcance</a></li>
+                    <li><a href="objetivos.html" class="nav-link"><i class="fas fa-bullseye"></i> Objetivos</a></li>
+                    <li><a href="justificacion.html" class="nav-link"><i class="fas fa-check-circle"></i>
+                            Justificación</a></li>
+                    <li><a href="problematica.html" class="nav-link"><i class="fas fa-exclamation-triangle"></i>
+                            Problemática</a></li>
+                    <li><a href="herramientas.html" class="nav-link"><i class="fas fa-tools"></i> Herramientas</a></li>
+                    <li><a href="diagramas.html" class="nav-link active"><i class="fas fa-project-diagram"></i>
+                            Diagramas</a></li>
+                    <li><a href="prototipo.html" class="nav-link"><i class="fas fa-cube"></i> Prototipo</a></li>
+                    <li><a href="plataformas-despliegue.html" class="nav-link"><i class="fas fa-cloud"></i>
+                            Plataformas</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+
+        <br><br>
+        <div class="diagramas-section">
+            <div class="diagramas-content">
+                <!-- Título principal -->
+                <div class="main-title-container">
+                    <h1 class="main-title">📊 DIAGRAMAS DEL SISTEMA</h1>
+                </div>
+
+                <!-- Introducción -->
+                <div class="diagrams-intro">
+
+                    <p class="intro-description">
+                        Los siguientes diagramas representan la <span class="highlight-text">arquitectura
+                            completa</span>
+                        del sistema de gestión de inventarios para distribución de bebidas alcohólicas,
+                        mostrando desde los casos de uso hasta el modelo de datos y la infraestructura de despliegue.
+                    </p>
+                </div>
+
+
+                <!-- Diagrama de Actividad -->
+                <div class="diagram-card activity" onclick="openDiagram('diagrama-actividad.html')">
+                    <div class="diagram-icon">🔄</div>
+                    <h3>Diagrama de Actividad</h3>
+                    <p>Flujo de procesos y actividades del sistema de inventarios</p>
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Diagrama</span>
+                    </div>
+                </div>
+
+                <!-- Diagrama de Clase -->
+                <div class="diagram-card class" onclick="openDiagram('diagrama-clase.html')">
+                    <div class="diagram-icon">🏗️</div>
+                    <h3>Diagrama de Clase</h3>
+                    <p>Estructura de clases y relaciones del sistema</p>
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Diagrama</span>
+                    </div>
+                </div>
+
+                <!-- Diagrama de Componente -->
+                <div class="diagram-card component" onclick="openDiagram('diagrama-componente.html')">
+                    <div class="diagram-icon">🧩</div>
+                    <h3>Diagrama de Componente</h3>
+                    <p>Arquitectura de componentes y sus dependencias</p>
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Diagrama</span>
+                    </div>
+                </div>
+
+                <!-- Diagrama de Despliegue -->
+                <div class="diagram-card deployment" onclick="openDiagram('diagrama-despliegue.html')">
+                    <div class="diagram-icon">🚀</div>
+                    <h3>Diagrama de Despliegue</h3>
+                    <p>Infraestructura y distribución del sistema</p>
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Diagrama</span>
+                    </div>
+                </div>
+
+                <!-- Diagrama de Secuencia -->
+                <div class="diagram-card sequence" onclick="openDiagram('diagrama-secuencia.html')">
+                    <div class="diagram-icon">📈</div>
+                    <h3>Diagrama de Secuencia</h3>
+                    <p>Interacciones temporales entre objetos</p>
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Diagrama</span>
+                    </div>
+                </div>
+
+                <!-- Diagrama de Uso -->
+                <div class="diagram-card usecase" onclick="openDiagram('diagrama-uso.html')">
+                    <div class="diagram-icon">👥</div>
+                    <h3>Diagrama de Casos de Uso</h3>
+                    <p>Funcionalidades y actores del sistema</p>
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Diagrama</span>
+                    </div>
+                </div>
+
+                <!-- Modelo Entidad-Relación -->
+                <div class="diagram-card er" onclick="openDiagram('modelo-entidad-relacion.html')">
+                    <div class="diagram-icon">🗄️</div>
+                    <h3>Modelo Entidad-Relación</h3>
+                    <p>Estructura de la base de datos del sistema</p>
+                    <div class="card-overlay">
+                        <span class="view-btn">Ver Diagrama</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- Navegación -->
+        <div class="navigation-buttons">
+            <button class="nav-btn prev-btn" onclick="goToPage('alcance.html')">
+                <i class="fas fa-arrow-left"></i> Alcance
+            </button>
+            <button class="nav-btn home-btn" onclick="goToPage('index.html')">
+                <i class="fas fa-home"></i> Inicio
+            </button>
+            <button class="nav-btn next-btn" onclick="goToPage('index.html')">
+                Finalizar <i class="fas fa-check"></i>
+            </button>
+        </div>
+        </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-boxes"></i> Gestión de Inventario Licores</h3>
+                    <p>Sistema integral para la administración de inventarios en el sector comercial de licores.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+
+                        <li><a href="objetivos.html"><i class="fas fa-bullseye"></i> Objetivos</a></li>
+                        <li><a href="herramientas.html"><i class="fas fa-tools"></i> Herramientas</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@gestioninventario.com</p>
+                        <p><i class="fas fa-phone"></i> +57 (123) 456-7890</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Bogotá, Colombia</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Gestión de Inventario Licores. Todos los derechos reservados.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="diagramas-script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagrama de Clase - Sistema de Inventarios</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="diagram-viewer-section">
+        <div class="diagram-viewer-content">
+            <!-- Header -->
+            <div class="diagram-header">
+                <button class="back-btn" onclick="goToPage('diagramas.html')">
+                    <span class="btn-icon">←</span>
+                    <span class="btn-text">Volver a Diagramas</span>
+                </button>
+                <h1 class="diagram-title">🏗️ Diagrama de Clase</h1>
+            </div>
+
+            <!-- Descripción -->
+            <div class="diagram-description">
+                <h2>Descripción del Diagrama</h2>
+                <p>
+                    Este diagrama presenta la <span class="highlight-text">estructura de clases</span> 
+                    del sistema, mostrando las entidades principales, sus atributos, métodos y 
+                    las relaciones entre ellas para el sistema de gestión de inventarios.
+                </p>
+            </div>
+
+            <!-- Imagen del diagrama -->
+            <div class="diagram-container">
+                <div class="diagram-image-wrapper">
+                    <img src="img/diagramas/diagrama de clase.png" 
+                         alt="Diagrama de Clase del Sistema" 
+                         class="diagram-image"
+                         onclick="toggleFullscreen(this)">
+                    <div class="zoom-hint">
+                        <span class="zoom-icon">🔍</span>
+                        <span>Haz clic para ampliar</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detalles técnicos -->
+            <div class="diagram-details">
+                <h2>Detalles Técnicos</h2>
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <h4>🎯 Propósito</h4>
+                        <p>Definir la estructura orientada a objetos del sistema</p>
+                    </div>
+                    <div class="detail-item">
+                        <h4>📋 Elementos Principales</h4>
+                        <p>Clases, atributos, métodos, herencia y asociaciones</p>
+                    </div>
+                    <div class="detail-item">
+                        <h4>🔗 Relaciones</h4>
+                        <p>Herencia, composición, agregación y dependencias</p>
+                    </div>
+                    <div class="detail-item">
+                        <h4>📦 Clases Principales</h4>
+                        <p>Producto, Inventario, Pedido, Usuario, Proveedor</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navegación entre diagramas -->
+            <div class="diagram-navigation">
+                <button class="nav-diagram-btn" onclick="goToPage('diagrama-actividad.html')">
+                    <span class="btn-icon">←</span>
+                    <span class="btn-text">Diagrama de Actividad</span>
+                </button>
+                <button class="nav-diagram-btn" onclick="goToPage('diagramas.html')">
+                    <span class="btn-icon">📊</span>
+                    <span class="btn-text">Todos los Diagramas</span>
+                </button>
+                <button class="nav-diagram-btn" onclick="goToPage('diagrama-componente.html')">
+                    <span class="btn-text">Diagrama de Componente</span>
+                    <span class="btn-icon">→</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para vista completa -->
+    <div id="fullscreenModal" class="fullscreen-modal" onclick="closeFullscreen()">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeFullscreen()">&times;</span>
+            <img id="fullscreenImage" src="" alt="Diagrama en pantalla completa">
+        </div>
+    </div>
+
+    <script src="diagramas-script.js"></script>
+</body>
+</html>
